@@ -1,0 +1,45 @@
+.products {
+  padding: 50px;
+}
+
+.products h1 {
+  margin-bottom: 20px;
+  color: green;
+  font-size: 37px;
+}
+.products p {
+  margin-bottom: 15px;
+}
+.products button {
+  padding: 15px 30px;
+  border: none;
+  background-color: green;
+  color: white;
+  box-shadow: 0 0 10px black;
+  border-radius: 10px;
+}
+.products-data {
+  margin: 50px auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+.card {
+  width: 270px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px green;
+}
+
+.card > h3 {
+  margin: 20px 0px;
+  color: green;
+}
+
+#noProducts {
+  color: red;
+  text-align: center;
+  margin-top: 50px;
+}
