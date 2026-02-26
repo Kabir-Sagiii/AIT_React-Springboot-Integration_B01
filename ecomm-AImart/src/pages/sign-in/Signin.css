@@ -1,0 +1,31 @@
+.sign-in {
+  width: 400px;
+  padding: 20px;
+  /* height: 300px; */
+  box-shadow: 0 0 10px black;
+  margin: 50px auto;
+  text-align: center;
+  background-color: darkgreen;
+  color: white;
+}
+.sign-in h1 {
+  color: white;
+  margin-bottom: 30px;
+}
+.form-control {
+  margin: 20px 0px;
+}
+.form-control input {
+  padding: 13px;
+  width: 300px;
+  border: 2px solid green;
+  border-radius: 10px;
+}
+.form-control button {
+  padding: 15px 50px;
+  border: none;
+  /* background-color: green; */
+  color: green;
+  font-size: 17px;
+  border-radius: 10px;
+}

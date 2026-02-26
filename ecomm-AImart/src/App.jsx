@@ -1,10 +1,12 @@
 import "./App.css";
-import Home from "./pages/home/Home.jsx";
-import Products from "./pages/products/Products.jsx";
+import Routing from "./components/Routing/Routing.jsx";
+import Nav from "./components/nav/Nav.jsx";
+
 function App() {
   return (
-    <div>
-      <Products />
+    <div className="app">
+      <Nav />
+      <Routing />
     </div>
   );
 }

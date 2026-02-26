@@ -1,38 +1,33 @@
 import "./Products.css";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { getProducts } from "./products.js";
+import Categories from "../../components/categories/Categories.jsx";
 function Products() {
   const [products, setProducts] = useState(null);
+  useEffect(() => {
+    getProducts(setProducts);
+  }, []);
   return (
     <div className="products">
-      <h1>Products Component</h1>
-      <p>
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Est veniam
-        perspiciatis quidem consectetur neque velit odio tempore nihil vel ex
-        ipsa ullam quam deserunt, distinctio, repellendus voluptatem ratione
-        dicta error molestiae illo? Dolore, dolor vero ullam, deleniti, sed quas
-        temporibus quae cupiditate eveniet iure illo eligendi enim expedita
-        dolorum? Corrupti saepe eum ipsum consequuntur molestias, voluptates
-        commodi repudiandae mollitia maxime odio iure amet beatae cum quaerat
-        magni impedit distinctio aliquid aspernatur obcaecati iste fugit quod!
-        Sed placeat culpa recusandae tenetur, perferendis quasi eum officia
-        ipsa. Est inventore iusto veritatis quidem, dolores nemo magni
-        consequuntur ipsa rerum tempora maxime obcaecati distinctio.
-      </p>
-      <button
-        onClick={() => {
-          getProducts(setProducts);
-        }}
-      >
-        Get Products
-      </button>
+      <div id="ad-bg-images">
+        <h1>Little Dreamers, Big Adventures!</h1>
+        <p>
+          A colorful and cheerful banner filled with smiling children, bright
+          balloons, rainbows, stars, and playful animals, inspiring imagination,
+          friendship, and endless fun.A vibrant kids-themed banner featuring
+          crayons, paint splashes, happy cartoon characters, and a sunny sky
+          background that sparks creativity and excitement.
+        </p>
+      </div>
+
+      <Categories />
 
       {products ? (
         <div className="products-data">
           {products &&
             products.map((product) => {
               return (
-                <div className="card">
+                <div className="card" key={product.id}>
                   <img src={product.image} width={"100%"} height={230} alt="" />
                   <h3>{product.title.slice(0, 21)}</h3>
                   <p>$ {product.price}</p>

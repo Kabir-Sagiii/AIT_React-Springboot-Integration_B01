@@ -1,0 +1,14 @@
+.category {
+  text-align: center;
+}
+.category > img {
+  border-radius: 50%;
+  box-shadow: 0 0 10px black;
+  margin-bottom: 7px;
+  border: 3px solid green;
+}
+.category > h2 {
+  margin: 0;
+  color: green;
+  font-size: 21px;
+}
